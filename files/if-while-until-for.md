@@ -1,6 +1,6 @@
 # If , while, until, for
 
-shell uses exit codes (```0``` = true/success, non-zero = false/failure), while **Python and C++** use **boolean** ```True/false``` directly (plus until is shell-only; Python and C++ use while not ... or while (!...)).
+Shell uses exit codes (```0``` = true/success, non-zero = false/failure), while **Python and C++** use **boolean** ```True/false``` directly (plus ```until``` is shell-only; Python and C++ use ```while not ...``` or ```while (!...)```).
 
 Clean Mental Model
 Shell (if, while, until): Evaluates commands by exit status (0 = satisfied, non-zero = not satisfied). until is the inverse of while.
