@@ -31,6 +31,9 @@ allowed-tools: Read, Write, Bash
   references/lxd-images.md first.
 - To validate and write the file with the script instead of by hand, run:
   python scripts/generate_tfvars.py --env dev --vm-name dev03
+- If a plan fails on the LXD provider, read the provider docs at
+  https://registry.terraform.io/providers/terraform-lxd/lxd/latest/docs
+
 ```
 Yes. The body is ordinary Markdown with no required syntax. The -, 1. and : characters have no special meaning to Claude. They're only formatting, and they make your steps and pointers easy to read:
 1. Numbered lists (1., 2.) for steps in order.
